@@ -1,0 +1,11 @@
+{
+  "chat.emi_patternizer_fix.finished": "[EMI 快速编码修复] 编码完成：成功 %d 个（背包满已丢弃 %d 个，跳过 %d 个）",
+  "chat.emi_patternizer_fix.cancelled": "[EMI 快速编码修复] 已手动中止编码（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.aborted_screen": "[EMI 快速编码修复] 界面或连接已变化，已中止编码（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.aborted_output": "[EMI 快速编码修复] 未检测到 %s 的新样板（可能空白样板不足或服务端拒绝），已中止（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.aborted_carried": "[EMI 快速编码修复] 背包已满且鼠标指针正拿着物品，无法丢弃溢出样板，已中止（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.aborted_slot_blocked": "[EMI 快速编码修复] 样板输出槽无法清空，已中止以防覆盖已有样板（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.aborted_error": "[EMI 快速编码修复] 编码出现异常，已中止：%s（已成功 %d/%d）",
+  "chat.emi_patternizer_fix.skipped_fill": "[EMI 快速编码修复] 已跳过 %s：EMI 填入配方失败",
+  "chat.emi_patternizer_fix.nothing_to_encode": "[EMI 快速编码修复] 当前配方树中没有待编码的样板"
+}

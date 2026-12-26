@@ -1,0 +1,11 @@
+{
+  "chat.emi_patternizer_fix.finished": "[EMI Patternizer Fix] Done: encoded %d (dropped %d, skipped %d)",
+  "chat.emi_patternizer_fix.cancelled": "[EMI Patternizer Fix] Encoding cancelled by user (%d/%d encoded)",
+  "chat.emi_patternizer_fix.aborted_screen": "[EMI Patternizer Fix] Encoding aborted because the screen or session changed (%d/%d encoded)",
+  "chat.emi_patternizer_fix.aborted_output": "[EMI Patternizer Fix] Encoding aborted: no pattern appeared in the output slot for %s (out of blank patterns or rejected by server; %d/%d encoded)",
+  "chat.emi_patternizer_fix.aborted_carried": "[EMI Patternizer Fix] Encoding aborted: cannot drop overflow pattern while holding an item on cursor (%d/%d encoded)",
+  "chat.emi_patternizer_fix.aborted_slot_blocked": "[EMI Patternizer Fix] Encoding aborted: pattern output slot could not be cleared (%d/%d encoded)",
+  "chat.emi_patternizer_fix.aborted_error": "[EMI Patternizer Fix] Encoding aborted due to an error: %s (%d/%d encoded)",
+  "chat.emi_patternizer_fix.skipped_fill": "[EMI Patternizer Fix] Skipped %s because EMI failed to fill the recipe",
+  "chat.emi_patternizer_fix.nothing_to_encode": "[EMI Patternizer Fix] No unencoded patterns found in the current recipe tree"
+}
