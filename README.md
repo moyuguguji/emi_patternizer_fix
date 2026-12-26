@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **EMI Patternizer** 修复与增强附属模组。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[EMI Patternizer](https://modrinth.com/mod/emi-patternizer)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi-patternizer)）修复与增强附属模组。
 
 ### 主要功能
 - **自上而下的树状排序**：按深度升序排列（同层按分类决胜），让合成样板生成顺序更合理。
@@ -34,7 +34,7 @@
 
 ## English
 
-An addon for **EMI Patternizer** on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
+An addon for **[EMI Patternizer](https://modrinth.com/mod/emi-patternizer)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi-patternizer)) on **Minecraft 1.21.1 (NeoForge 21.1.267)**.
 
 ### Key Features
 - **Top-Down Tree Ordering**: Orders patterns by ascending depth with category tie-breaking.
